@@ -1,0 +1,1 @@
+PostGraph can only be used on Mac and Linux currently.

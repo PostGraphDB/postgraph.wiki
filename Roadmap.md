@@ -7,7 +7,7 @@ PostGraphs current goal is to reach a point of stability, type safety and compat
 * Ensure Cypher Queries are ACID safe in all cases
 * Implement the Vertex, Edge, Path, and Partial Path types for use in Cypher Queries.
 * Windows support
-* Robust support and better is about for Indices
+* Robust support for indices
 * A manual
 * Datetime support
 
